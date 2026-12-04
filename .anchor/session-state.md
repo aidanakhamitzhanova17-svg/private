@@ -1,6 +1,6 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-12-04 03:22:01_  ·  branch: `claude/zealous-gauss-kvrruy`
+_Updated: 2026-12-04 03:22:46_  ·  branch: `claude/zealous-gauss-kvrruy`
 
 ## Uncommitted changes
 ```
@@ -15,6 +15,7 @@ Diff stat:
 
 ## Recent commits
 ```
+7c56e33 Update trend video: top row and brand-style caption
 c36ce09 Update auto-saved session state
 eb6f132 Add cover v6 per feedback
 27d2faf Update auto-saved session state
@@ -22,7 +23,6 @@ eb6f132 Add cover v6 per feedback
 3beee8a Update auto-saved session state
 736f4ab Add cover v5 and 7.5s reel video
 4e07992 Update auto-saved session state
-d9351d8 Add cover v4: white title at bottom
 ```
 
 ## Resume
