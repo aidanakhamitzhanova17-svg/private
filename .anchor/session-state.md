@@ -1,6 +1,6 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-12-04 03:26:33_  ·  branch: `claude/zealous-gauss-kvrruy`
+_Updated: 2026-12-04 03:27:17_  ·  branch: `claude/zealous-gauss-kvrruy`
 
 ## Uncommitted changes
 ```
@@ -15,6 +15,7 @@ Diff stat:
 
 ## Recent commits
 ```
+56c4922 Add post text
 2f86906 Update auto-saved session state
 9c48611 Keep top labels clear of chair legs in cover and video
 7acbd17 Update auto-saved session state
@@ -22,7 +23,6 @@ Diff stat:
 c0fd236 Update auto-saved session state
 7c56e33 Update trend video: top row and brand-style caption
 c36ce09 Update auto-saved session state
-eb6f132 Add cover v6 per feedback
 ```
 
 ## Resume
