@@ -1,19 +1,21 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-12-04 03:10:00_  ·  branch: `claude/zealous-gauss-kvrruy`
+_Updated: 2026-12-04 03:10:37_  ·  branch: `claude/zealous-gauss-kvrruy`
 
 ## Uncommitted changes
 ```
-?? .anchor/
+ M .anchor/session-state.md
 ```
 
 Diff stat:
 ```
-
+ .anchor/session-state.md | 15 ++-------------
+ 1 file changed, 2 insertions(+), 13 deletions(-)
 ```
 
 ## Recent commits
 ```
+0346bae Add auto-saved session state
 f4f6deb Create README.md
 ```
 
