@@ -1,6 +1,6 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-12-04 03:43:11_  ·  branch: `claude/zealous-gauss-kvrruy`
+_Updated: 2026-12-04 03:43:19_  ·  branch: `claude/zealous-gauss-kvrruy`
 
 ## Uncommitted changes
 ```
@@ -15,6 +15,7 @@ Diff stat:
 
 ## Recent commits
 ```
+39add89 Update auto-saved session state
 639ea84 Re-render trend video: sharper upscaled frames, closer crop, smaller caption
 bf27246 Add sharper cover v9
 0981e7c Update auto-saved session state
@@ -22,7 +23,6 @@ bf27246 Add sharper cover v9
 15ffb03 Update auto-saved session state
 56c4922 Add post text
 2f86906 Update auto-saved session state
-9c48611 Keep top labels clear of chair legs in cover and video
 ```
 
 ## Resume
