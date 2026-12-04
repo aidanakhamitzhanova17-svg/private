@@ -1,6 +1,6 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-12-04 03:43:19_  ·  branch: `claude/zealous-gauss-kvrruy`
+_Updated: 2026-12-04 03:48:37_  ·  branch: `claude/zealous-gauss-kvrruy`
 
 ## Uncommitted changes
 ```
@@ -15,6 +15,7 @@ Diff stat:
 
 ## Recent commits
 ```
+1390dae Add 9:16 reels cover with grid-safe text
 39add89 Update auto-saved session state
 639ea84 Re-render trend video: sharper upscaled frames, closer crop, smaller caption
 bf27246 Add sharper cover v9
@@ -22,7 +23,6 @@ bf27246 Add sharper cover v9
 503bb62 Centre her frame in video, two-line cover title, rewrite post
 15ffb03 Update auto-saved session state
 56c4922 Add post text
-2f86906 Update auto-saved session state
 ```
 
 ## Resume
