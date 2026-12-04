@@ -1,6 +1,6 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-12-04 03:14:10_  ·  branch: `claude/zealous-gauss-kvrruy`
+_Updated: 2026-12-04 03:14:41_  ·  branch: `claude/zealous-gauss-kvrruy`
 
 ## Uncommitted changes
 ```
@@ -15,6 +15,7 @@ Diff stat:
 
 ## Recent commits
 ```
+5098bbb Add cover v2 with text over photo
 7491b80 Update auto-saved session state
 5777bac Update auto-saved session state
 9a7d571 Update auto-saved session state
@@ -22,7 +23,6 @@ Diff stat:
 155b154 Update auto-saved session state
 be45b12 Update auto-saved session state
 b98ac53 Update auto-saved session state
-0346bae Add auto-saved session state
 ```
 
 ## Resume
