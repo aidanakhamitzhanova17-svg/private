@@ -1,6 +1,6 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-12-04 03:12:32_  ·  branch: `claude/zealous-gauss-kvrruy`
+_Updated: 2026-12-04 03:13:13_  ·  branch: `claude/zealous-gauss-kvrruy`
 
 ## Uncommitted changes
 ```
@@ -9,12 +9,13 @@ _Updated: 2026-12-04 03:12:32_  ·  branch: `claude/zealous-gauss-kvrruy`
 
 Diff stat:
 ```
- .anchor/session-state.md | 17 +----------------
- 1 file changed, 1 insertion(+), 16 deletions(-)
+ .anchor/session-state.md | 18 +-----------------
+ 1 file changed, 1 insertion(+), 17 deletions(-)
 ```
 
 ## Recent commits
 ```
+6038329 Add draft cover for reel 'Моя женская свобода'
 155b154 Update auto-saved session state
 be45b12 Update auto-saved session state
 b98ac53 Update auto-saved session state
