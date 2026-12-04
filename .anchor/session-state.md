@@ -1,6 +1,6 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-12-04 03:16:23_  ·  branch: `claude/zealous-gauss-kvrruy`
+_Updated: 2026-12-04 03:16:53_  ·  branch: `claude/zealous-gauss-kvrruy`
 
 ## Uncommitted changes
 ```
@@ -15,6 +15,7 @@ Diff stat:
 
 ## Recent commits
 ```
+d9351d8 Add cover v4: white title at bottom
 bf81b83 Update auto-saved session state
 276e93a Add cover v3 in brand style
 7705cd2 Update auto-saved session state
@@ -22,7 +23,6 @@ bf81b83 Update auto-saved session state
 7491b80 Update auto-saved session state
 5777bac Update auto-saved session state
 9a7d571 Update auto-saved session state
-6038329 Add draft cover for reel 'Моя женская свобода'
 ```
 
 ## Resume
